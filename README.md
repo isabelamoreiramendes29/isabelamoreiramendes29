@@ -12,7 +12,7 @@ Computer Engineering student at [Inatel](https://inatel.br) (Brazil, class of 20
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**Cemtinel**](https://github.com/isabelamoreiramendes29/Fetin2026) | Real-time monitoring of concrete from the plant to the job site: sensors on the truck, mobile app for whoever receives it. Presented at Fetin 2026. | React Native, Supabase, MQTT, ESP8266 |
+| [**Cemtinel**](https://github.com/isabelamoreiramendes29/cemtinel) | Real-time monitoring of concrete from the plant to the job site: sensors on the truck, mobile app for whoever receives it. Presented at Fetin 2026. | React Native, Supabase, MQTT, ESP8266 |
 | [**Federated learning with LoRa**](https://github.com/isabelamoreiramendes29/IC_AprendizadoFederativo) | Undergraduate research: lossless compression of real sensor data (INMET) for model updates sent over LoRa. | Python |
 | [**Pharmacy management system**](https://github.com/isabelamoreiramendes29/Trabalho_POO_Farmacia) | Object-oriented pharmacy system with UML, custom exceptions and pluggable sale processing. | Java |
 | [**Pharmacy database app**](https://github.com/isabelamoreiramendes29/Trabalho_BD) | Relational model and CLI app with DAOs for catalog, customers and sales. | Python, MySQL |
