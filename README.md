@@ -2,7 +2,6 @@
 
 Computer Engineering student at [Inatel](https://inatel.br) (Brazil, class of 2029). I build software end to end, from the sensor to the app, and I do undergraduate research on **federated learning over LoRa** at WAI-Lab.
 
-- 🎯 Looking for software engineering internships (back-end / Java)
 - 📚 Currently learning: Java + Spring Boot, data structures and algorithms, cloud
 - 🌎 Portuguese (native) · English (advanced) · Spanish (intermediate)
 
